@@ -533,3 +533,13 @@ button{
     color: black;
     line-height: 1.9;
 }
+.page5{
+    border: 1px solid red;
+    min-height: 450px;
+    width: 100%;
+    margin:50px auto;
+}
+.page5 img{
+    height: 70dvh;
+    width: 100%;
+}
